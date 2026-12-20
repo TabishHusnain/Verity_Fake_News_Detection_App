@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q1",
+    "realHeadline": "Central bank holds benchmark interest rate steady at 4.5% following quarterly inflation report",
+    "fakeHeadline": "URGENT LEAK: Banks to FREEZE all personal savings accounts TONIGHT unless you move funds NOW!!",
+    "technique": "Appeal to Emotion",
+    "explanation": "Uses ALL-CAPS urgency ('URGENT', 'TONIGHT', 'NOW') and fear to bypass critical verification before sharing."
+  },
+  {
+    "id": "q2",
+    "realHeadline": "Phase 2 clinical trial reports modest symptom improvement in 180 adult participants over 12 weeks",
+    "fakeHeadline": "DOCTORS FURIOUS: One kitchen spice CURES all chronic illness in 48 hours, big pharma hides it!",
+    "technique": "Conspiracy & Miracle Claim",
+    "explanation": "Pairs an implausible absolute cure with an unnamed 'hidden enemy' conspiracy instead of citing peer-reviewed data."
+  },
+  {
+    "id": "q3",
+    "realHeadline": "Regional transit authority approves 3% fare adjustment starting next fiscal year",
+    "fakeHeadline": "Either we ban ALL cars immediately or public transit collapses forever—pick a side!",
+    "technique": "False Dichotomy",
+    "explanation": "Forces two extreme, artificial choices while ignoring practical policy alternatives and budget details."
+  },
+  {
+    "id": "q4",
+    "realHeadline": "Annual hospital admissions rose 4% in winter while seasonal flu vaccinations reached 62% coverage",
+    "fakeHeadline": "PROOF: 100% of winter hospital visitors drank tap water—tap water causes winter illness!",
+    "technique": "Cherry-Picked Statistic",
+    "explanation": "Confuses universal baseline correlation with causation by stripping context and control comparisons."
+  },
+  {
+    "id": "q5",
+    "realHeadline": "National Election Commission updates polling booth accessibility hours for rural districts",
+    "fakeHeadline": "OFFICIAL NOTICE (Share to 10 groups): Text your ID number to confirm your ballot or be deleted!",
+    "technique": "Impersonation",
+    "explanation": "Mimics an official authority tone and uses chain-forward pressure to harvest personal data or suppress votes."
+  },
+  {
+    "id": "q6",
+    "realHeadline": "Archival 2017 wildfire photo republished in climate resilience retrospective report",
+    "fakeHeadline": "HAPPENING RIGHT NOW OUTSIDE DOWNTOWN! Media refuses to show these flames!",
+    "technique": "Out-of-Context Framing",
+    "explanation": "Attaches an urgent 'happening right now' caption to old or unrelated imagery (a classic cheapfake tactic)."
+  },
+  {
+    "id": "q7",
+    "realHeadline": "Energy ministry publishes draft grid storage roadmap for public comment through October",
+    "fakeHeadline": "SHOCKING SECRET: Smart meters are secretly recording every conversation in your living room!",
+    "technique": "Appeal to Emotion",
+    "explanation": "Triggers surveillance paranoia without any technical evidence or official hardware specification."
+  },
+  {
+    "id": "q8",
+    "realHeadline": "University nutrition study finds balanced fiber intake supports healthy gut microbiome diversity",
+    "fakeHeadline": "EXPOSED: Superfood berry makes you 10 years younger overnight—only 12 bottles left!",
+    "technique": "Scarcity & Sensationalism",
+    "explanation": "Combines impossible overnight health claims with artificial scarcity to push commercial clicks."
+  },
+  {
+    "id": "q9",
+    "realHeadline": "Municipal water department schedules routine main flushing on Tuesday morning",
+    "fakeHeadline": "SHARE BEFORE DELETED: City secretly shutting off water to everyone for 14 days starting midnight!",
+    "technique": "Appeal to Emotion",
+    "explanation": "Uses 'share before deleted' urgency to turn routine public maintenance into a panic chain forward."
+  },
+  {
+    "id": "q10",
+    "realHeadline": "Technology consortium releases open standard for cryptographic image provenance metadata",
+    "fakeHeadline": "You MUST either quit the internet forever or accept total AI mind control today!",
+    "technique": "False Dichotomy",
+    "explanation": "Presents a false all-or-nothing dilemma while ignoring technical standards and regulatory safeguards."
+  }
+]

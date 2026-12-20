@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calm Editorial Light Mode Palette -->
+    <color name="verity_background">#F8FAFC</color>
+    <color name="verity_surface">#FFFFFF</color>
+    <color name="verity_surface_variant">#F1F5F9</color>
+    <color name="verity_surface_container_low">#F4F7FB</color>
+    <color name="verity_surface_container">#EDF2F7</color>
+    <color name="verity_surface_container_high">#E2E8F0</color>
+    <color name="verity_primary">#1E3A8A</color>
+    <color name="verity_on_primary">#FFFFFF</color>
+    <color name="verity_primary_container">#DBEAFE</color>
+    <color name="verity_on_primary_container">#1E3A8A</color>
+    <color name="verity_secondary">#0F766E</color>
+    <color name="verity_on_secondary">#FFFFFF</color>
+    <color name="verity_secondary_container">#CCFBF1</color>
+    <color name="verity_on_secondary_container">#0F766E</color>
+    <color name="verity_on_surface">#0F172A</color>
+    <color name="verity_on_surface_variant">#475569</color>
+    <color name="verity_outline">#CBD5E1</color>
+    <color name="verity_outline_variant">#E2E8F0</color>
+    <color name="verity_glass_start">#FFFFFFFF</color>
+    <color name="verity_glass_end">#FFF1F5F9</color>
+    <color name="verity_shimmer_base">#E2E8F0</color>
+    <color name="verity_shimmer_highlight">#F8FAFC</color>
+
+    <!-- Semantic Verdict Colors -->
+    <color name="verdict_verified">#10B981</color>
+    <color name="verdict_verified_bg">#ECFDF5</color>
+    <color name="verdict_misleading">#F59E0B</color>
+    <color name="verdict_misleading_bg">#FFFBEB</color>
+    <color name="verdict_false">#EF4444</color>
+    <color name="verdict_false_bg">#FEF2F2</color>
+    <color name="verdict_insufficient">#64748B</color>
+    <color name="verdict_insufficient_bg">#F1F5F9</color>
+    <color name="verdict_satire">#8B5CF6</color>
+    <color name="verdict_satire_bg">#F5F3FF</color>
+
+    <!-- Status & Utility -->
+    <color name="verity_offline_bg">#FEF3C7</color>
+    <color name="verity_offline_text">#92400E</color>
+    <color name="verity_divider">#E2E8F0</color>
+</resources>

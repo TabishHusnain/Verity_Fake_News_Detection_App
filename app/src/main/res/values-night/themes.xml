@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Verity" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verity_primary</item>
+        <item name="colorOnPrimary">@color/verity_on_primary</item>
+        <item name="colorPrimaryContainer">@color/verity_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/verity_on_primary_container</item>
+        <item name="colorSecondary">@color/verity_secondary</item>
+        <item name="colorOnSecondary">@color/verity_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/verity_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/verity_on_secondary_container</item>
+        <item name="android:colorBackground">@color/verity_background</item>
+        <item name="colorSurface">@color/verity_surface</item>
+        <item name="colorSurfaceVariant">@color/verity_surface_variant</item>
+        <item name="colorOnSurface">@color/verity_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/verity_on_surface_variant</item>
+        <item name="colorOutline">@color/verity_outline</item>
+        <item name="colorOutlineVariant">@color/verity_outline_variant</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

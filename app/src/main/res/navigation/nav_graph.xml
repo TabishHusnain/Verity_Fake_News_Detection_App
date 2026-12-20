@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/scannerFragment">
+
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.verity.app.ui.scanner.ScannerFragment"
+        android:label="@string/nav_scanner" />
+
+    <fragment
+        android:id="@+id/radarFragment"
+        android:name="com.verity.app.ui.radar.RadarFragment"
+        android:label="@string/nav_radar" />
+
+    <fragment
+        android:id="@+id/vaultFragment"
+        android:name="com.verity.app.ui.vault.VaultFragment"
+        android:label="@string/nav_vault" />
+
+    <fragment
+        android:id="@+id/preBunkFragment"
+        android:name="com.verity.app.ui.prebunk.PreBunkFragment"
+        android:label="@string/nav_prebunk" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.verity.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_command" />
+</navigation>

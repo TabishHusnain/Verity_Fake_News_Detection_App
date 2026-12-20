@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ShapeAppearance.Verity.Card" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/card_radius</item>
+    </style>
+
+    <style name="ShapeAppearance.Verity.Pill" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/pill_radius</item>
+    </style>
+
+    <style name="Verity.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/verity_surface</item>
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/verity_outline_variant</item>
+        <item name="android:stateListAnimator">@animator/verity_card_press</item>
+    </style>
+
+    <style name="Verity.Card.Tinted" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/verity_surface_container_low</item>
+        <item name="cardCornerRadius">@dimen/card_radius_sm</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/verity_outline_variant</item>
+        <item name="android:stateListAnimator">@animator/verity_card_press</item>
+    </style>
+
+    <style name="Verity.Title.Editorial" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/verity_on_surface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="Verity.SectionHeader" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/verity_on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Verity.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/verity_on_surface_variant</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="Verity.Label.Mono" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/verity_on_surface_variant</item>
+    </style>
+
+    <style name="Verity.Button.Primary" parent="Widget.Material3.Button">
+        <item name="cornerRadius">@dimen/button_radius</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:stateListAnimator">@animator/verity_button_press</item>
+    </style>
+
+    <style name="Verity.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/button_radius</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="strokeColor">@color/verity_outline</item>
+        <item name="android:stateListAnimator">@animator/verity_button_press</item>
+    </style>
+
+    <style name="Verity.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">12dp</item>
+        <item name="chipStrokeColor">@color/verity_outline</item>
+        <item name="android:stateListAnimator">@animator/verity_button_press</item>
+    </style>
+</resources>

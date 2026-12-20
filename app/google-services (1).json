@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981394755950",
+    "project_id": "verity-df325",
+    "storage_bucket": "verity-df325.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981394755950:android:30e0a209c97dcef10e717f",
+        "android_client_info": {
+          "package_name": "com.verity.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8CPcdxwdYzeiYORSZzeybcqRjRbYh_Bg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
